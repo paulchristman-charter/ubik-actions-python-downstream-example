@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "name": "Kinetic Energy Analysis",
+  "description": "Analyzes kinetic energy distribution and performs statistical simulations",
+  "dockerfile": "Dockerfile",
+  "inputs": [
+    {
+      "parameter": "kinetic_energy",
+      "type": "number",
+      "unit": "J",
+      "description": "Initial kinetic energy to analyze",
+      "required": true
+    },
+    {
+      "parameter": "mass",
+      "type": "number",
+      "unit": "kg",
+      "description": "Mass of the object",
+      "required": true
+    }
+  ],
+  "outputs": [
+    {
+      "parameter": "analysis_result",
+      "type": "number",
+      "unit": "score",
+      "description": "Statistical analysis score from simulations"
+    }
+  ]
+}
